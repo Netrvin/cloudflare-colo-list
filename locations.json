@@ -1296,14 +1296,6 @@
         "region": "Asia Pacific"
     },
     {
-        "cca2": "BR",
-        "city": "Joinville",
-        "iata": "JOI",
-        "lat": -26.224501,
-        "lon": -48.797401,
-        "region": "South America"
-    },
-    {
         "cca2": "ID",
         "city": "Yogyakarta-Java Island",
         "iata": "JOG",
