@@ -872,6 +872,14 @@
         "region": "Europe"
     },
     {
+        "cca2": "MX",
+        "city": "Monterrey",
+        "iata": "MTY",
+        "lat": 25.7785,
+        "lon": -100.107002,
+        "region": "North America"
+    },
+    {
         "cca2": "BY",
         "city": "Minsk",
         "iata": "MSQ",

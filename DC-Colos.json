@@ -1966,6 +1966,15 @@
         "name": "Minsk, Belarus",
         "region": "Europe"
     },
+    "MTY": {
+        "cca2": "MX",
+        "city": "Monterrey",
+        "country": "Mexico",
+        "lat": 25.7785,
+        "lon": -100.107002,
+        "name": "Monterrey, Mexico",
+        "region": "North America"
+    },
     "MUC": {
         "cca2": "DE",
         "city": "Munich",
