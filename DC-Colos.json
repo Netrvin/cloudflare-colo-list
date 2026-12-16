@@ -1631,10 +1631,8 @@
     },
     "LED": {
         "cca2": "RU",
-        "city": "St. Petersburg",
+        "city": "Saint Petersburg",
         "country": "Russia",
-        "lat": 59.800301,
-        "lon": 30.262501,
         "name": "Saint Petersburg, Russia",
         "region": "Europe"
     },

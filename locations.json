@@ -1160,14 +1160,6 @@
         "region": "Asia Pacific"
     },
     {
-        "cca2": "RU",
-        "city": "St. Petersburg",
-        "iata": "LED",
-        "lat": 59.800301,
-        "lon": 30.262501,
-        "region": "Europe"
-    },
-    {
         "cca2": "CY",
         "city": "Larnarca",
         "iata": "LCA",
