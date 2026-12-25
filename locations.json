@@ -1824,6 +1824,14 @@
         "region": "Asia Pacific"
     },
     {
+        "cca2": "IN",
+        "city": "Dehradun",
+        "iata": "DED",
+        "lat": 30.189699,
+        "lon": 78.180298,
+        "region": "Asia Pacific"
+    },
+    {
         "cca2": "TZ",
         "city": "Dar es Salaam",
         "iata": "DAR",

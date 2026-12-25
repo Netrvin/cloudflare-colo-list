@@ -800,6 +800,15 @@
         "name": "Dar es Salaam, Tanzania",
         "region": "Africa"
     },
+    "DED": {
+        "cca2": "IN",
+        "city": "Dehradun",
+        "country": "India",
+        "lat": 30.189699,
+        "lon": 78.180298,
+        "name": "Dehradun, India",
+        "region": "Asia Pacific"
+    },
     "DEL": {
         "cca2": "IN",
         "city": "New Delhi",
